@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "custom-brand-example",
+  "name": "示例品牌",
+  "localizedNames": {
+    "zh-Hans": "示例品牌",
+    "zh-Hant": "範例品牌",
+    "en": "Example Brand"
+  },
+  "brandAliases": ["示例品牌", "Example Brand"],
+  "region": "CN",
+  "language": "zh-Hans",
+  "category": "other",
+  "version": "2026.12.19",
+  "sourceUpdatedAt": "2026-12-19",
+  "sourceAttribution": "自建营养数据库，仅供参考。",
+  "sourceURL": "https://example.com/nutrition",
+  "items": [
+    {
+      "id": "custom-brand-example:chicken-bowl",
+      "name": "照烧鸡腿饭",
+      "aliases": ["照烧鸡饭"],
+      "category": "food",
+      "group": "主食",
+      "basisUnit": "serving",
+      "servingDescription": "1份 (约380g)",
+      "servingAmount": 380,
+      "servingUnit": "g",
+      "caloriesKcal": 620,
+      "proteinG": 34,
+      "carbsG": 78,
+      "fatG": 18,
+      "sodiumMg": 980,
+      "notes": "按标准份量录入"
+    },
+    {
+      "id": "custom-brand-example:iced-latte-m",
+      "name": "冰拿铁 (中杯)",
+      "aliases": ["冰拿铁中杯", "中杯冰拿铁"],
+      "category": "drink",
+      "group": "咖啡",
+      "variant": "中",
+      "basisUnit": "serving",
+      "servingDescription": "中杯 (约350ml)",
+      "servingAmount": 350,
+      "servingUnit": "ml",
+      "caloriesKcal": 145,
+      "proteinG": 7,
+      "carbsG": 13,
+      "fatG": 7,
+      "beverageKind": "coffee",
+      "caffeineMg": 150,
+      "notes": "无糖全脂奶"
+    }
+  ]
+}
