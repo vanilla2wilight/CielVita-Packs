@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "description": "Upstream source registry for periodic refresh of Ciel Vita Public Nutrition Packs.",
+  "sources": [
+    {
+      "packId": "mcdonalds-cn",
+      "name": "麦当劳中国",
+      "fetchMode": "live-http",
+      "recommendedCadence": "monthly",
+      "sourceURL": "https://www.mcdonalds.com.cn/nutrition_calculator",
+      "portalURL": "https://www.mcdonalds.com.cn/nutrition_calculator",
+      "builder": "scripts/build_mcdonalds_cn.py",
+      "lastFetchedAt": "2026-12-18",
+      "notes": "Page embeds complete `var raw_data = {...}` JSON; supports unattended automated HTTP refresh."
+    },
+    {
+      "packId": "laoxiangji-cn",
+      "name": "老乡鸡",
+      "fetchMode": "pdf-report",
+      "recommendedCadence": "annual",
+      "sourceURL": "https://lxjchina.com.cn/upload/2026-05/177828991193340300.pdf",
+      "portalURL": "https://lxjchina.com.cn/",
+      "extractor": "scripts/extract_laoxiangji_pdf.swift",
+      "builder": "scripts/build_laoxiangji_cn.py",
+      "lastFetchedAt": "2026-12-18",
+      "sourcePublishedAt": "2026-04-30",
+      "notes": "Annual PDF Traceability Report (v2.0, 2026-04-30). Update `sourceURL` and `sourcePublishedAt` when a new annual report PDF is released, then run `update_packs.py --pack laoxiangji-cn`."
+    }
+  ]
+}

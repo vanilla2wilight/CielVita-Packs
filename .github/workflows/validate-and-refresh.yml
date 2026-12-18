@@ -1,0 +1,49 @@
+name: Validate & Refresh Nutrition Packs
+
+on:
+  pull_request:
+    paths:
+      - 'packs/**'
+      - 'index.json'
+      - 'sources.json'
+      - 'scripts/**'
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      refresh_live:
+        description: 'Fetch latest live-http sources and commit updates if changed'
+        type: boolean
+        default: true
+  schedule:
+    # Monthly refresh check on the 1st of each month at 02:00 UTC
+    - cron: '0 2 1 * *'
+
+permissions:
+  contents: write
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Refresh live-http sources (scheduled or manual)
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.refresh_live)
+        run: python3 scripts/update_packs.py --live-only
+      - name: Validate packs and index integrity
+        run: python3 scripts/validate_packs.py
+      - name: Commit refreshed packs if changed
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.refresh_live)
+        run: |
+          if ! git diff --quiet packs/ index.json sources.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add packs/ index.json sources.json
+            git commit -m "chore(packs): refresh live nutrition packs"
+            git push
+          else
+            echo "No upstream changes detected."
+          fi

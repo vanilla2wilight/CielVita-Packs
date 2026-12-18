@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "catalogId": "cielvita-official",
+  "catalogName": "Ciel Vita Public Nutrition Packs",
+  "updatedAt": "2026-12-18T15:52:54Z",
+  "packs": [
+    {
+      "id": "laoxiangji-cn",
+      "name": "老乡鸡",
+      "localizedNames": {
+        "zh-Hans": "老乡鸡",
+        "zh-Hant": "老鄉雞",
+        "en": "Laoxiangji"
+      },
+      "brandAliases": [
+        "老乡鸡",
+        "老鄉雞",
+        "肥西老母鸡",
+        "Laoxiangji",
+        "LXJ"
+      ],
+      "region": "CN",
+      "language": "zh-Hans",
+      "category": "chinese-dining",
+      "version": "2026.04.30",
+      "sourceUpdatedAt": "2026-04-30",
+      "sourceAttribution": "数据整理自《老乡鸡菜品溯源报告 2.0》（2026年4月30日发布），每 100g 营养成分仅供参考。",
+      "sourceURL": "https://lxjchina.com.cn/upload/2026-05/177828991193340300.pdf",
+      "itemCount": 148,
+      "sizeBytes": 107541,
+      "sha256": "d6ca7380fea14389449957569daa6d9bfca3d0b23b0c1660fa528f18b2955414",
+      "downloadURL": "https://raw.githubusercontent.com/vanilla2wilight/CielVita-Packs/main/packs/laoxiangji-cn.json"
+    },
+    {
+      "id": "mcdonalds-cn",
+      "name": "麦当劳中国",
+      "localizedNames": {
+        "zh-Hans": "麦当劳中国",
+        "zh-Hant": "麥當勞中國",
+        "en": "McDonald's China"
+      },
+      "brandAliases": [
+        "麦当劳",
+        "麦记",
+        "金拱门",
+        "M记",
+        "McDonald's",
+        "McDonalds",
+        "McCafe",
+        "McCafé",
+        "麦咖啡"
+      ],
+      "region": "CN",
+      "language": "zh-Hans",
+      "category": "fast-food",
+      "version": "2026.12.18",
+      "sourceUpdatedAt": "2026-12-18",
+      "sourceAttribution": "数据整理自麦当劳中国官网公开营养计算器，仅供参考。",
+      "sourceURL": "https://www.mcdonalds.com.cn/nutrition_calculator",
+      "itemCount": 132,
+      "sizeBytes": 102937,
+      "sha256": "cf8caa20f40b90159c980b1dbd3c91c37068bdeef392d6a50322f71d3082a5f1",
+      "downloadURL": "https://raw.githubusercontent.com/vanilla2wilight/CielVita-Packs/main/packs/mcdonalds-cn.json"
+    }
+  ]
+}
