@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "cielvita-official",
   "catalogName": "Ciel Vita Public Nutrition Packs",
-  "updatedAt": "2026-12-18T15:52:54Z",
+  "updatedAt": "2026-12-19T01:02:02Z",
   "packs": [
     {
       "id": "laoxiangji-cn",
@@ -30,6 +30,31 @@
       "sizeBytes": 107541,
       "sha256": "d6ca7380fea14389449957569daa6d9bfca3d0b23b0c1660fa528f18b2955414",
       "downloadURL": "https://raw.githubusercontent.com/vanilla2wilight/CielVita-Packs/main/packs/laoxiangji-cn.json"
+    },
+    {
+      "id": "matsuya",
+      "name": "松屋",
+      "localizedNames": {
+        "zh-Hans": "松屋",
+        "zh-Hant": "松屋",
+        "en": "Matsuya"
+      },
+      "brandAliases": [
+        "松屋",
+        "Matsuya",
+        "松屋フーズ"
+      ],
+      "region": "JP",
+      "language": "ja",
+      "category": "fast-food",
+      "version": "2026.12.15",
+      "sourceUpdatedAt": "2026-12-15",
+      "sourceAttribution": "数据整理自松屋官方公开营养成分表（2026年12月15日版），仅供参考。",
+      "sourceURL": "https://www.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf",
+      "itemCount": 167,
+      "sizeBytes": 78585,
+      "sha256": "099a104ac6a669833db5d7d2a68c41dd19d10bc3100f522e43cbf00e93d02fd0",
+      "downloadURL": "https://raw.githubusercontent.com/vanilla2wilight/CielVita-Packs/main/packs/matsuya.json"
     },
     {
       "id": "mcdonalds-cn",
@@ -61,6 +86,58 @@
       "sizeBytes": 102937,
       "sha256": "cf8caa20f40b90159c980b1dbd3c91c37068bdeef392d6a50322f71d3082a5f1",
       "downloadURL": "https://raw.githubusercontent.com/vanilla2wilight/CielVita-Packs/main/packs/mcdonalds-cn.json"
+    },
+    {
+      "id": "starbucks",
+      "name": "星巴克",
+      "localizedNames": {
+        "zh-Hans": "星巴克",
+        "zh-Hant": "星巴克",
+        "en": "Starbucks"
+      },
+      "brandAliases": [
+        "星巴克",
+        "Starbucks",
+        "SBUX",
+        "星爸爸"
+      ],
+      "region": "GLOBAL",
+      "language": "zh-Hans",
+      "category": "coffee-tea",
+      "version": "2026.11.26",
+      "sourceUpdatedAt": "2026-11-26",
+      "sourceAttribution": "数据整理自 Starbucks 官方 2026-11 核心饮品与食品营养指南（含精确咖啡因含量，按全脂/燕麦/脱脂标准配方），仅供参考。",
+      "sourceURL": "https://www.starbucks.co.uk/sites/starbucks-uk-pwa/files/2026-11/HOL_26_UK_AllergenBook_CORE_BEVERAGE_v04.pdf",
+      "itemCount": 383,
+      "sizeBytes": 352087,
+      "sha256": "29f435f4880b79a488f82193ad7cbb40ee4a5405d7c8c19f76f7cd9db169d3cc",
+      "downloadURL": "https://raw.githubusercontent.com/vanilla2wilight/CielVita-Packs/main/packs/starbucks.json"
+    },
+    {
+      "id": "subway-hk",
+      "name": "赛百味",
+      "localizedNames": {
+        "zh-Hans": "赛百味",
+        "zh-Hant": "賽百味",
+        "en": "Subway (HK & Macau)"
+      },
+      "brandAliases": [
+        "赛百味",
+        "賽百味",
+        "Subway",
+        "SUBWAY"
+      ],
+      "region": "HK",
+      "language": "zh-Hans",
+      "category": "fast-food",
+      "version": "2023.08.31",
+      "sourceUpdatedAt": "2023-08-31",
+      "sourceAttribution": "数据整理自 Subway 香港及澳门官方公开营养指南（2023年8月版），仅供参考。",
+      "sourceURL": "https://www.subway.com.hk/wp-content/uploads/2023/11/Hong-Kong-Macau-Nutritional-Webguide-Aug-2023.pdf",
+      "itemCount": 84,
+      "sizeBytes": 69884,
+      "sha256": "0abf524881e36d9001d960f7facbcdb419cf1736eaf765b7084149df60e57d49",
+      "downloadURL": "https://raw.githubusercontent.com/vanilla2wilight/CielVita-Packs/main/packs/subway-hk.json"
     }
   ]
 }

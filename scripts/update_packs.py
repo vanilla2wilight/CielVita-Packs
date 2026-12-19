@@ -76,6 +76,43 @@ def refresh_pack(entry: dict, today: str) -> None:
                 ],
                 check=True,
             )
+    elif fetch_mode == "pdf-multi-report":
+        if sys.platform != "darwin":
+            print(f"Skipping {pack_id}: PDFKit extractor requires macOS (current platform: {sys.platform}).")
+            return
+        with tempfile.TemporaryDirectory(prefix=f"cielvita-{pack_id}-") as tmp:
+            tmp_dir = Path(tmp)
+            pdf1 = tmp_dir / f"{pack_id}_primary.pdf"
+            pdf2 = tmp_dir / f"{pack_id}_secondary.pdf"
+            raw_json = tmp_dir / f"{pack_id}_raw.json"
+            download_file(entry["sourceURL"], pdf1, referer=entry.get("portalURL"))
+            download_file(entry["secondarySourceURL"], pdf2, referer=entry.get("portalURL"))
+            env = os.environ.copy()
+            env.setdefault("CLANG_MODULE_CACHE_PATH", "/tmp/swift-modcache")
+            subprocess.run(
+                [
+                    "swift",
+                    "-module-cache-path",
+                    env["CLANG_MODULE_CACHE_PATH"],
+                    str(ROOT / entry["extractor"]),
+                    str(pdf1),
+                    str(pdf2),
+                    str(raw_json),
+                ],
+                check=True,
+                env=env,
+            )
+            subprocess.run(
+                [
+                    sys.executable,
+                    str(ROOT / entry["builder"]),
+                    "--input-json",
+                    str(raw_json),
+                    "--output",
+                    str(out_path),
+                ],
+                check=True,
+            )
     else:
         raise ValueError(f"Unsupported fetchMode: {fetch_mode}")
 

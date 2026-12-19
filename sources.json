@@ -24,7 +24,47 @@
       "builder": "scripts/build_laoxiangji_cn.py",
       "lastFetchedAt": "2026-12-18",
       "sourcePublishedAt": "2026-04-30",
-      "notes": "Annual PDF Traceability Report (v2.0, 2026-04-30). Update `sourceURL` and `sourcePublishedAt` when a new annual report PDF is released, then run `update_packs.py --pack laoxiangji-cn`."
+      "notes": "Annual PDF Traceability Report (v2.0, 2026-04-30). Update `sourceURL` and `sourcePublishedAt` when a new annual report PDF is released."
+    },
+    {
+      "packId": "starbucks",
+      "name": "星巴克",
+      "fetchMode": "pdf-multi-report",
+      "recommendedCadence": "quarterly",
+      "sourceURL": "https://www.starbucks.co.uk/sites/starbucks-uk-pwa/files/2026-11/HOL_26_UK_AllergenBook_CORE_BEVERAGE_v04.pdf",
+      "secondarySourceURL": "https://www.starbucks.co.uk/sites/starbucks-uk-pwa/files/2026-11/HOL26_UK_AllergenBook_CORE_FOOD_v04.pdf",
+      "portalURL": "https://www.starbucks.co.uk/nutrition",
+      "extractor": "scripts/extract_starbucks_pdf.swift",
+      "builder": "scripts/build_starbucks.py",
+      "lastFetchedAt": "2026-12-19",
+      "sourcePublishedAt": "2026-11-26",
+      "notes": "Official Starbucks Core Beverage & Food Nutrition Guides (includes exact caffeine mg across Short/Tall/Grande/Venti and whole/oat/skimmed milk builds)."
+    },
+    {
+      "packId": "subway-hk",
+      "name": "赛百味",
+      "fetchMode": "pdf-report",
+      "recommendedCadence": "semiannual",
+      "sourceURL": "https://www.subway.com.hk/wp-content/uploads/2023/11/Hong-Kong-Macau-Nutritional-Webguide-Aug-2023.pdf",
+      "portalURL": "https://www.subway.com.hk/zh-hans/menu/",
+      "extractor": "scripts/extract_subway_hk_pdf.swift",
+      "builder": "scripts/build_subway_hk.py",
+      "lastFetchedAt": "2026-12-19",
+      "sourcePublishedAt": "2023-08-31",
+      "notes": "Official Subway Hong Kong & Macau Nutrition Guide (per-serving 6-inch subs, salads, cookies, breads, cheeses, sauces)."
+    },
+    {
+      "packId": "matsuya",
+      "name": "松屋",
+      "fetchMode": "pdf-report",
+      "recommendedCadence": "monthly",
+      "sourceURL": "https://www.matsuyafoods.co.jp/matsuya/pdf/261215_nutritional_matsuya.pdf",
+      "portalURL": "https://www.matsuyafoods.co.jp/matsuya/safety/allergen.html",
+      "extractor": "scripts/extract_matsuya_pdf.swift",
+      "builder": "scripts/build_matsuya.py",
+      "lastFetchedAt": "2026-12-19",
+      "sourcePublishedAt": "2026-12-15",
+      "notes": "Official Matsuya Nutrition & Allergen PDF table (updated frequently on matsuyafoods.co.jp)."
     }
   ]
 }
