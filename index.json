@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "cielvita-official",
   "catalogName": "Ciel Vita Public Nutrition Packs",
-  "updatedAt": "2026-12-19T01:02:02Z",
+  "updatedAt": "2026-12-21T00:52:50Z",
   "packs": [
     {
       "id": "laoxiangji-cn",
@@ -78,13 +78,13 @@
       "region": "CN",
       "language": "zh-Hans",
       "category": "fast-food",
-      "version": "2026.12.18",
-      "sourceUpdatedAt": "2026-12-18",
+      "version": "2026.12.21",
+      "sourceUpdatedAt": "2026-12-21",
       "sourceAttribution": "数据整理自麦当劳中国官网公开营养计算器，仅供参考。",
       "sourceURL": "https://www.mcdonalds.com.cn/nutrition_calculator",
       "itemCount": 132,
-      "sizeBytes": 102937,
-      "sha256": "cf8caa20f40b90159c980b1dbd3c91c37068bdeef392d6a50322f71d3082a5f1",
+      "sizeBytes": 106087,
+      "sha256": "d74bbbd8a38998ea5c9a5e284bf430c78f247b1e61293b3ee8bfd86c0599a77d",
       "downloadURL": "https://raw.githubusercontent.com/vanilla2wilight/CielVita-Packs/main/packs/mcdonalds-cn.json"
     },
     {

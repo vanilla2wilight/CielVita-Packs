@@ -211,7 +211,7 @@ def build_pack(html: str, source_date: str) -> dict[str, Any]:
                 variant = None if raw_variant in ("", "默认", title) else raw_variant
 
                 category, beverage_kind = infer_category_and_beverage_kind(cat_name, title)
-                unit_label = "g"
+                unit_label = "ml" if category == "drink" else "g"
                 serving_parts: list[str] = []
                 if variant:
                     if variant in ("迷你", "小", "中", "大"):
@@ -263,7 +263,7 @@ def build_pack(html: str, source_date: str) -> dict[str, Any]:
                     "proteinG": round1(protein),
                     "carbsG": round1(carbs),
                     "fatG": round1(fat),
-                    "notes": "麦当劳中国官方营养计算器",
+                    "notes": "麦当劳中国官方营养计算器（饮品按净重约 1g≈1ml 折算）" if category == "drink" else "麦当劳中国官方营养计算器",
                     "sourceRef": f"product:{pid}/type:{tid}",
                 }
                 if aliases:
